@@ -14,4 +14,4 @@ Data files are **NOT** included in any of the directories in this repository. Us
 ## Toolkit/Python Libraries Used
 pandas, matplotlib, seaborn, plotly, scipy (stats)
 
-These projects are coded in Google Colaboratory.
+Projects are coded in Google Colaboratory and Jupyter Notebook.
